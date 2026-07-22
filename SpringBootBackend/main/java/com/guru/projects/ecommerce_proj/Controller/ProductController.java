@@ -97,8 +97,13 @@ public class ProductController {
         }else{
             return new ResponseEntity<>("Product not Found!!", HttpStatus.NOT_FOUND);
         }
+    }
 
+    @GetMapping("/products/search")
+    public ResponseEntity<List<Product>> searchProducts(@RequestParam String keyword){
+        List<Product> products = productService.searchProducts(keyword);
 
+        return new ResponseEntity<>(products, HttpStatus.OK);
     }
 
 }
