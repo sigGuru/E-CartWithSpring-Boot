@@ -1,4 +1,4 @@
-import axios from "../axios.jsx";
+import axios from "../axios";
 import { useState, useEffect, createContext } from "react";
 
 const AppContext = createContext({
