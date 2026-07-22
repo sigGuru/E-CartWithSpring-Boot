@@ -1,12 +1,12 @@
 import "./App.css";
 import React, { useState, useEffect } from "react";
-import Home from "./components/Home";
-import Navbar from "./components/Navbar";
+import Home from "./components/Home.jsx";
+import Navbar from "./components/Navbar.jsx";
 import Cart from "./components/Cart.jsx";
-import AddProduct from "./components/AddProduct";
-import Product from "./components/Product";
+import AddProduct from "./components/AddProduct.jsx";
+import Product from "./components/Product.jsx";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { AppProvider } from "./Context/Context";
+import { AppProvider } from "./Context/Context.jsx";
 
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
